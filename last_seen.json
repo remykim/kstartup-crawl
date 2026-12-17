@@ -2,7 +2,7 @@
   "posts": {
     "171419": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:40:54+00:00",
+      "checked_at": "2026-12-17T00:45:35+00:00",
       "id": "171419",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=171419",
@@ -14,7 +14,7 @@
     },
     "175783": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:40:39+00:00",
+      "checked_at": "2026-12-17T00:45:21+00:00",
       "id": "175783",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783",
@@ -26,7 +26,7 @@
     },
     "176076": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:40:24+00:00",
+      "checked_at": "2026-12-17T00:45:06+00:00",
       "id": "176076",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176076",
@@ -38,7 +38,7 @@
     },
     "176286": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:40:09+00:00",
+      "checked_at": "2026-12-17T00:44:52+00:00",
       "id": "176286",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176286",
@@ -650,7 +650,7 @@
     },
     "179887": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:39:53+00:00",
+      "checked_at": "2026-12-17T00:44:37+00:00",
       "id": "179887",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
@@ -662,7 +662,7 @@
     },
     "179931": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-16T18:45:14+00:00",
+      "checked_at": "2026-12-17T00:49:40+00:00",
       "id": "179931",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179931",
@@ -674,7 +674,7 @@
     },
     "179941": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:41:55+00:00",
+      "checked_at": "2026-12-17T00:46:33+00:00",
       "id": "179941",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
@@ -686,7 +686,7 @@
     },
     "179952": {
       "age": "만 20세 이상 ~ 만 39세 이하",
-      "checked_at": "2026-12-16T18:44:58+00:00",
+      "checked_at": "2026-12-17T00:49:25+00:00",
       "id": "179952",
       "is_target": false,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179952",
@@ -696,7 +696,7 @@
     },
     "179953": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:41:40+00:00",
+      "checked_at": "2026-12-17T00:46:19+00:00",
       "id": "179953",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
@@ -708,7 +708,7 @@
     },
     "179959": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-16T18:44:27+00:00",
+      "checked_at": "2026-12-17T00:48:57+00:00",
       "id": "179959",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179959",
@@ -720,7 +720,7 @@
     },
     "179960": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:44:43+00:00",
+      "checked_at": "2026-12-17T00:49:11+00:00",
       "id": "179960",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179960",
@@ -732,7 +732,7 @@
     },
     "179965": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-16T18:42:57+00:00",
+      "checked_at": "2026-12-17T00:47:30+00:00",
       "id": "179965",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965",
@@ -744,7 +744,7 @@
     },
     "179966": {
       "age": "만 20세 이상 ~ 만 39세 이하",
-      "checked_at": "2026-12-16T18:43:57+00:00",
+      "checked_at": "2026-12-17T00:48:28+00:00",
       "id": "179966",
       "is_target": false,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179966",
@@ -754,7 +754,7 @@
     },
     "179969": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-16T18:43:27+00:00",
+      "checked_at": "2026-12-17T00:47:59+00:00",
       "id": "179969",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179969",
@@ -766,7 +766,7 @@
     },
     "179971": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-16T18:44:12+00:00",
+      "checked_at": "2026-12-17T00:48:42+00:00",
       "id": "179971",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971",
@@ -778,7 +778,7 @@
     },
     "179972": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-16T18:43:12+00:00",
+      "checked_at": "2026-12-17T00:47:45+00:00",
       "id": "179972",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179972",
@@ -790,7 +790,7 @@
     },
     "179978": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-16T18:43:42+00:00",
+      "checked_at": "2026-12-17T00:48:13+00:00",
       "id": "179978",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179978",
@@ -802,7 +802,7 @@
     },
     "179980": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-16T18:42:41+00:00",
+      "checked_at": "2026-12-17T00:47:16+00:00",
       "id": "179980",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179980",
@@ -814,7 +814,7 @@
     },
     "179983": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:42:26+00:00",
+      "checked_at": "2026-12-17T00:47:02+00:00",
       "id": "179983",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983",
@@ -826,7 +826,7 @@
     },
     "179985": {
       "age": "만 20세 이상 ~ 만 39세 이하",
-      "checked_at": "2026-12-16T18:42:11+00:00",
+      "checked_at": "2026-12-17T00:46:47+00:00",
       "id": "179985",
       "is_target": false,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985",
@@ -836,7 +836,7 @@
     },
     "179999": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:41:25+00:00",
+      "checked_at": "2026-12-17T00:46:04+00:00",
       "id": "179999",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
@@ -848,7 +848,7 @@
     },
     "180000": {
       "age": "전체",
-      "checked_at": "2026-12-16T18:41:09+00:00",
+      "checked_at": "2026-12-17T00:45:50+00:00",
       "id": "180000",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
@@ -859,6 +859,6 @@
       "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고"
     }
   },
-  "updated_at": "2026-12-16T18:45:15+00:00",
+  "updated_at": "2026-12-17T00:49:40+00:00",
   "version": 2
 }
