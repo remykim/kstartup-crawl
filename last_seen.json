@@ -2,7 +2,7 @@
   "posts": {
     "171419": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:49:44+00:00",
+      "checked_at": "2026-12-18T14:42:30+00:00",
       "id": "171419",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=171419",
@@ -14,7 +14,7 @@
     },
     "175783": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:49:30+00:00",
+      "checked_at": "2026-12-18T14:42:16+00:00",
       "id": "175783",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783",
@@ -26,7 +26,7 @@
     },
     "176076": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:49:16+00:00",
+      "checked_at": "2026-12-18T14:42:01+00:00",
       "id": "176076",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176076",
@@ -38,7 +38,7 @@
     },
     "176286": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:49:02+00:00",
+      "checked_at": "2026-12-18T14:41:47+00:00",
       "id": "176286",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176286",
@@ -624,33 +624,9 @@
       "signature": "8dce27e694ed1417099c84fc61d6213c61df965a429639282b4d27c7fe2218b4",
       "title": "모두의 창업 프로젝트 2기 AI 솔루션 공급기업 모집공고"
     },
-    "178896": {
-      "age": "전체",
-      "checked_at": "2026-09-28T07:23:28+00:00",
-      "id": "178896",
-      "is_target": true,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178896",
-      "notified_at": "2026-09-14T09:17:16+00:00",
-      "notified_signature": "989ee0378ed54913cf1eaab2e3ed2bf19acd60adab7002c91f79181a83964053",
-      "period": "2026-08-12 ~ 2026-09-28 18:00",
-      "signature": "989ee0378ed54913cf1eaab2e3ed2bf19acd60adab7002c91f79181a83964053",
-      "title": "2026년 모두의 창업 글로벌 재외국민 프로그램 참여자 모집 공고"
-    },
-    "179698": {
-      "age": "전체",
-      "checked_at": "2026-12-11T01:08:12+00:00",
-      "id": "179698",
-      "is_target": true,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179698",
-      "notified_at": "2026-11-04T15:10:41+00:00",
-      "notified_signature": "2b8804ffadee928ff35b9d59cf66a376f26ab9be470dcf206bc587c60333f0ab",
-      "period": "2026-11-05 ~ 2026-12-11 18:00",
-      "signature": "2b8804ffadee928ff35b9d59cf66a376f26ab9be470dcf206bc587c60333f0ab",
-      "title": "신산업 분야 및 시장전문가 예비위원단 공개모집"
-    },
     "179887": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:48:49+00:00",
+      "checked_at": "2026-12-18T14:41:33+00:00",
       "id": "179887",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
@@ -662,7 +638,7 @@
     },
     "179910": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-18T07:52:17+00:00",
+      "checked_at": "2026-12-18T14:46:45+00:00",
       "id": "179910",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910",
@@ -674,7 +650,7 @@
     },
     "179941": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:48:35+00:00",
+      "checked_at": "2026-12-18T14:41:19+00:00",
       "id": "179941",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
@@ -686,7 +662,7 @@
     },
     "179953": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:50:40+00:00",
+      "checked_at": "2026-12-18T14:43:26+00:00",
       "id": "179953",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
@@ -696,21 +672,9 @@
       "signature": "6cd823e4e2049951196e2be9824c7b25f2f797982818c1e49311cb8e2dead920",
       "title": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고"
     },
-    "179965": {
-      "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-18T07:53:27+00:00",
-      "id": "179965",
-      "is_target": true,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965",
-      "notified_at": "2026-12-09T18:21:21+00:00",
-      "notified_signature": "01c5603b1e49537d1bccae32845b7e80c886e2076a1fd771bb33731d1603169a",
-      "period": "2026-12-07 ~ 2026-12-21 14:00",
-      "signature": "01c5603b1e49537d1bccae32845b7e80c886e2076a1fd771bb33731d1603169a",
-      "title": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집"
-    },
     "179976": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:52:03+00:00",
+      "checked_at": "2026-12-18T14:46:30+00:00",
       "id": "179976",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179976",
@@ -720,55 +684,21 @@
       "signature": "ad44c8b8f51469b9b4d56c5530fb1de638b21ff35b29b3b0153a30debbc605c3",
       "title": "(상시) 한전KDN 서울본부 창업지원공간 'KDN 이음밸리' 입주기업 모집"
     },
-    "179980": {
-      "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-18T07:53:13+00:00",
-      "id": "179980",
-      "is_target": true,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179980",
-      "notified_at": "2026-12-16T07:58:04+00:00",
-      "notified_signature": "c1f49cefe1e7374a770dbedb6bb5344c2eeb9412cf8cddfd93aba448e4bdcd5b",
-      "period": "2027-01-04 ~ 2027-01-06 17:00",
-      "signature": "c1f49cefe1e7374a770dbedb6bb5344c2eeb9412cf8cddfd93aba448e4bdcd5b",
-      "title": "2027년 안양산업진흥원 제1차 신규 입주기업 모집 공고"
-    },
-    "179983": {
+    "179988": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:52:59+00:00",
-      "id": "179983",
+      "checked_at": "2026-12-18T14:44:37+00:00",
+      "id": "179988",
       "is_target": true,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983",
-      "notified_at": "2026-12-11T16:58:48+00:00",
-      "notified_signature": "c5834cee753c3f4ac4f316c855f7f94e1efed49b2eb7f47437fbd07993f456e0",
-      "period": "2026-12-08 ~ 2026-12-20 23:59",
-      "signature": "c5834cee753c3f4ac4f316c855f7f94e1efed49b2eb7f47437fbd07993f456e0",
-      "title": "한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)"
-    },
-    "179985": {
-      "age": "만 20세 이상 ~ 만 39세 이하",
-      "checked_at": "2026-12-18T07:52:45+00:00",
-      "id": "179985",
-      "is_target": false,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985",
-      "period": "2026-12-10 ~ 2027-01-05 23:59",
-      "signature": "9a938a9f2341791afb4951c38a8cda600195c6f861bc92f23fa41b2d8e3903be",
-      "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)"
-    },
-    "179987": {
-      "age": "전체",
-      "checked_at": "2026-12-18T07:52:31+00:00",
-      "id": "179987",
-      "is_target": true,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987",
-      "notified_at": "2026-12-17T06:58:39+00:00",
-      "notified_signature": "3d0f79204d81c96bca9dcf1377e889ef7821e0ada727f2612434366df3d6278a",
-      "period": "2026-12-11 ~ 2026-12-21 23:59",
-      "signature": "3d0f79204d81c96bca9dcf1377e889ef7821e0ada727f2612434366df3d6278a",
-      "title": "투자·금융·경제 분야 전문가와 함께하는 서리풀 창업 모자이크 토크콘서트"
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988",
+      "notified_at": "2026-12-18T14:46:47+00:00",
+      "notified_signature": "3ae143b3f3ab9fffb3dd982707b82f50bc30f2b0f543e2fdef999bc50c5d84c9",
+      "period": "2026-12-10 ~ 2026-12-21 17:00",
+      "signature": "3ae143b3f3ab9fffb3dd982707b82f50bc30f2b0f543e2fdef999bc50c5d84c9",
+      "title": "2026년 서울창업허브 창동 성과공유회"
     },
     "179991": {
       "age": "만 20세 이상 ~ 만 39세 이하",
-      "checked_at": "2026-12-18T07:51:35+00:00",
+      "checked_at": "2026-12-18T14:46:02+00:00",
       "id": "179991",
       "is_target": false,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179991",
@@ -778,7 +708,7 @@
     },
     "179992": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:50:54+00:00",
+      "checked_at": "2026-12-18T14:45:34+00:00",
       "id": "179992",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179992",
@@ -790,7 +720,7 @@
     },
     "179993": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:51:49+00:00",
+      "checked_at": "2026-12-18T14:46:16+00:00",
       "id": "179993",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179993",
@@ -802,7 +732,7 @@
     },
     "179997": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-18T07:51:21+00:00",
+      "checked_at": "2026-12-18T14:45:48+00:00",
       "id": "179997",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997",
@@ -814,7 +744,7 @@
     },
     "179999": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:50:26+00:00",
+      "checked_at": "2026-12-18T14:43:12+00:00",
       "id": "179999",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
@@ -826,7 +756,7 @@
     },
     "180000": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:50:12+00:00",
+      "checked_at": "2026-12-18T14:42:58+00:00",
       "id": "180000",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
@@ -836,21 +766,55 @@
       "signature": "760197f7ab7028c0b456d4c0c4cfa3ed80c1c7ce2c43cce91f0c1ff6c7c04749",
       "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고"
     },
-    "180001": {
+    "180002": {
+      "age": "만 20세 이상 ~ 만 39세 이하",
+      "checked_at": "2026-12-18T14:43:40+00:00",
+      "id": "180002",
+      "is_target": false,
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002",
+      "period": "2026-12-15 ~ 2026-12-28 12:00",
+      "signature": "28a0792d1f53dc554a7f1c5b9aed1a2be5fb141339266e300a112c64c026103d",
+      "title": "중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집"
+    },
+    "180003": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:51:07+00:00",
-      "id": "180001",
+      "checked_at": "2026-12-18T14:45:05+00:00",
+      "id": "180003",
       "is_target": true,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180001",
-      "notified_at": "2026-12-18T02:02:46+00:00",
-      "notified_signature": "577daad056916697ae3b0ef1c014bc425c72278834ab88334cf7218af92bcb17",
-      "period": "2026-11-16 ~ 2026-12-18 18:00",
-      "signature": "577daad056916697ae3b0ef1c014bc425c72278834ab88334cf7218af92bcb17",
-      "title": "2027년 상반기 KDB NextONE 전북 1기 스타트업 모집"
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180003",
+      "notified_at": "2026-12-18T14:46:48+00:00",
+      "notified_signature": "6bd8599e255d68b8a1542d8ffe8a1cc412eb6cb835bd7cb158b2c8fb4760a0ae",
+      "period": "2026-12-15 ~ 2026-12-31 16:00",
+      "signature": "6bd8599e255d68b8a1542d8ffe8a1cc412eb6cb835bd7cb158b2c8fb4760a0ae",
+      "title": "2027년 창원시 1인창조기업지원센터 입주기업 모집 공고"
+    },
+    "180004": {
+      "age": "전체",
+      "checked_at": "2026-12-18T14:43:54+00:00",
+      "id": "180004",
+      "is_target": true,
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180004",
+      "notified_at": "2026-12-18T14:46:46+00:00",
+      "notified_signature": "0fa655c84ca6357bede66d019d161c601c8bdb8cd5001a448547b5d6c62f0911",
+      "period": "2026-12-16 ~ 2027-01-29 23:59",
+      "signature": "0fa655c84ca6357bede66d019d161c601c8bdb8cd5001a448547b5d6c62f0911",
+      "title": "[강동구 청년해냄센터] 취약분야 상시 컨설팅 1월 참가자 모집 공고"
+    },
+    "180005": {
+      "age": "전체",
+      "checked_at": "2026-12-18T14:44:08+00:00",
+      "id": "180005",
+      "is_target": true,
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005",
+      "notified_at": "2026-12-18T14:46:46+00:00",
+      "notified_signature": "3e5bc21fa7cdaf163c745d5c26df305998d50aa600e6f0ed22bf6dca5e3db844",
+      "period": "2026-12-16 ~ 2026-12-23 13:00",
+      "signature": "3e5bc21fa7cdaf163c745d5c26df305998d50aa600e6f0ed22bf6dca5e3db844",
+      "title": "2026 실험실 창업기업 투자유치 역량 고도화 데모데이 투자자 모집"
     },
     "180006": {
       "age": "전체",
-      "checked_at": "2026-12-18T07:49:58+00:00",
+      "checked_at": "2026-12-18T14:42:44+00:00",
       "id": "180006",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006",
@@ -859,8 +823,40 @@
       "period": "2026-12-17 ~ 2027-01-14 16:00",
       "signature": "fdb51127f669eee57e627e80138f534fc9de46029b28a98e8cf2fc2b58bdcad6",
       "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고"
+    },
+    "180007": {
+      "age": "만 20세 이상 ~ 만 39세 이하",
+      "checked_at": "2026-12-18T14:44:23+00:00",
+      "id": "180007",
+      "is_target": false,
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180007",
+      "period": "2026-12-17 ~ 2027-01-04 23:59",
+      "signature": "ae8c0c7df04e10e286f6370c28d0ef285323d1bc83140d05396299107771e4a8",
+      "title": "홍익대학교(세종) 지역 청년&학생 창업 부트캠프「HIVE : Local Value Creator」 신청자 모집"
+    },
+    "180008": {
+      "age": "만 20세 이상 ~ 만 39세 이하",
+      "checked_at": "2026-12-18T14:44:51+00:00",
+      "id": "180008",
+      "is_target": false,
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180008",
+      "period": "2026-12-08 ~ 2026-12-22 16:00",
+      "signature": "8dd7ae1a2cb339dc8d41b36c2237c5f06881bc2da497e47c269987fb399e7d94",
+      "title": "2027년도 종로청년창업센터 입주기업 모집 안내"
+    },
+    "180011": {
+      "age": "전체",
+      "checked_at": "2026-12-18T14:45:20+00:00",
+      "id": "180011",
+      "is_target": true,
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180011",
+      "notified_at": "2026-12-18T14:46:48+00:00",
+      "notified_signature": "2a7a7dd157e436978ddc343e94cb0fed7443a1beea79805a0ccdbbd3449f1080",
+      "period": "2026-12-11 ~ 2027-01-12 17:00",
+      "signature": "2a7a7dd157e436978ddc343e94cb0fed7443a1beea79805a0ccdbbd3449f1080",
+      "title": "2027년 ICT 학점연계 프로젝트 인턴십 참여 기업 모집"
     }
   },
-  "updated_at": "2026-12-18T07:53:28+00:00",
+  "updated_at": "2026-12-18T14:46:48+00:00",
   "version": 2
 }
