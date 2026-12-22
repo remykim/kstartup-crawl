@@ -2,7 +2,7 @@
   "posts": {
     "171419": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:34:43+00:00",
+      "checked_at": "2026-12-22T17:30:18+00:00",
       "id": "171419",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=171419",
@@ -14,7 +14,7 @@
     },
     "175783": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:34:28+00:00",
+      "checked_at": "2026-12-22T17:30:03+00:00",
       "id": "175783",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=175783",
@@ -26,7 +26,7 @@
     },
     "176076": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:34:14+00:00",
+      "checked_at": "2026-12-22T17:29:48+00:00",
       "id": "176076",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176076",
@@ -38,7 +38,7 @@
     },
     "176286": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:33:59+00:00",
+      "checked_at": "2026-12-22T17:29:33+00:00",
       "id": "176286",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176286",
@@ -614,7 +614,7 @@
     },
     "179887": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:33:45+00:00",
+      "checked_at": "2026-12-22T17:29:18+00:00",
       "id": "179887",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
@@ -626,7 +626,7 @@
     },
     "179941": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:36:10+00:00",
+      "checked_at": "2026-12-22T17:31:46+00:00",
       "id": "179941",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
@@ -638,7 +638,7 @@
     },
     "179953": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:35:55+00:00",
+      "checked_at": "2026-12-22T17:31:32+00:00",
       "id": "179953",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
@@ -650,7 +650,7 @@
     },
     "179988": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:37:51+00:00",
+      "checked_at": "2026-12-22T17:33:59+00:00",
       "id": "179988",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988",
@@ -662,7 +662,7 @@
     },
     "179991": {
       "age": "만 20세 이상 ~ 만 39세 이하",
-      "checked_at": "2026-12-22T02:39:18+00:00",
+      "checked_at": "2026-12-22T17:35:13+00:00",
       "id": "179991",
       "is_target": false,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179991",
@@ -672,7 +672,7 @@
     },
     "179992": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:38:49+00:00",
+      "checked_at": "2026-12-22T17:34:43+00:00",
       "id": "179992",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179992",
@@ -682,21 +682,9 @@
       "signature": "9baa88b76c40f285c844bf80fa618d6e9c8d50161178ce942a56deb96fbe0162",
       "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회"
     },
-    "179993": {
-      "age": "전체",
-      "checked_at": "2026-12-22T02:39:33+00:00",
-      "id": "179993",
-      "is_target": true,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179993",
-      "notified_at": "2026-12-17T06:58:37+00:00",
-      "notified_signature": "dc335c1c17bd0f0f7dd13cfff105509b8738db3ac0244b3f84cf822d5c4ea00f",
-      "period": "2026-12-14 ~ 2026-12-23 10:00",
-      "signature": "dc335c1c17bd0f0f7dd13cfff105509b8738db3ac0244b3f84cf822d5c4ea00f",
-      "title": "실패하지 않는 사업계획서 작성 전략 : PSST 구조 완전 정복(제12차 DDM 벤처스타트업 아카데미)"
-    },
     "179997": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-22T02:39:04+00:00",
+      "checked_at": "2026-12-22T17:34:58+00:00",
       "id": "179997",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997",
@@ -708,7 +696,7 @@
     },
     "179999": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:35:41+00:00",
+      "checked_at": "2026-12-22T17:31:16+00:00",
       "id": "179999",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
@@ -720,7 +708,7 @@
     },
     "180000": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:35:26+00:00",
+      "checked_at": "2026-12-22T17:31:02+00:00",
       "id": "180000",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
@@ -732,7 +720,7 @@
     },
     "180002": {
       "age": "만 20세 이상 ~ 만 39세 이하",
-      "checked_at": "2026-12-22T02:36:53+00:00",
+      "checked_at": "2026-12-22T17:33:00+00:00",
       "id": "180002",
       "is_target": false,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180002",
@@ -742,7 +730,7 @@
     },
     "180003": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:38:20+00:00",
+      "checked_at": "2026-12-22T17:34:14+00:00",
       "id": "180003",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180003",
@@ -754,7 +742,7 @@
     },
     "180004": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:37:08+00:00",
+      "checked_at": "2026-12-22T17:33:15+00:00",
       "id": "180004",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180004",
@@ -766,7 +754,7 @@
     },
     "180005": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:37:22+00:00",
+      "checked_at": "2026-12-22T17:33:30+00:00",
       "id": "180005",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005",
@@ -778,7 +766,7 @@
     },
     "180006": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:35:12+00:00",
+      "checked_at": "2026-12-22T17:30:47+00:00",
       "id": "180006",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006",
@@ -790,7 +778,7 @@
     },
     "180007": {
       "age": "만 20세 이상 ~ 만 39세 이하",
-      "checked_at": "2026-12-22T02:37:37+00:00",
+      "checked_at": "2026-12-22T17:33:44+00:00",
       "id": "180007",
       "is_target": false,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180007",
@@ -798,19 +786,9 @@
       "signature": "ae8c0c7df04e10e286f6370c28d0ef285323d1bc83140d05396299107771e4a8",
       "title": "홍익대학교(세종) 지역 청년&학생 창업 부트캠프「HIVE : Local Value Creator」 신청자 모집"
     },
-    "180008": {
-      "age": "만 20세 이상 ~ 만 39세 이하",
-      "checked_at": "2026-12-22T02:38:06+00:00",
-      "id": "180008",
-      "is_target": false,
-      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180008",
-      "period": "2026-12-08 ~ 2026-12-22 16:00",
-      "signature": "8dd7ae1a2cb339dc8d41b36c2237c5f06881bc2da497e47c269987fb399e7d94",
-      "title": "2027년도 종로청년창업센터 입주기업 모집 안내"
-    },
     "180011": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:38:35+00:00",
+      "checked_at": "2026-12-22T17:34:28+00:00",
       "id": "180011",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180011",
@@ -822,7 +800,7 @@
     },
     "180012": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-22T02:36:39+00:00",
+      "checked_at": "2026-12-22T17:32:45+00:00",
       "id": "180012",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180012",
@@ -834,7 +812,7 @@
     },
     "180014": {
       "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
-      "checked_at": "2026-12-22T02:36:24+00:00",
+      "checked_at": "2026-12-22T17:32:30+00:00",
       "id": "180014",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180014",
@@ -844,9 +822,19 @@
       "signature": "8b9df6654e3b6d0fc387d6dfbf0ed9d3c1c263220fc74aad1c3ff008ed4d644c",
       "title": "2027년 상반기 광진경제허브센터 신규 입주기업 모집 공고"
     },
+    "180017": {
+      "age": "만 20세 미만, 만 20세 이상 ~ 만 39세 이하",
+      "checked_at": "2026-12-22T17:32:01+00:00",
+      "id": "180017",
+      "is_target": false,
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017",
+      "period": "2026-12-21 ~ 2026-12-27 23:59",
+      "signature": "53ce993cd66159e7831a36bdbf2cf7dbbee22b7d9a8fc69e592d52a4582a3302",
+      "title": "[서울시립대학교 캠퍼스타운] 2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집"
+    },
     "180018": {
       "age": "전체",
-      "checked_at": "2026-12-22T02:34:57+00:00",
+      "checked_at": "2026-12-22T17:30:32+00:00",
       "id": "180018",
       "is_target": true,
       "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180018",
@@ -855,8 +843,20 @@
       "period": "2026-12-29 ~ 2027-01-13 16:00",
       "signature": "a6eec8ca8cb8199bd27e64e0a6d721900a7759a500008d7636af2544e3c6e342",
       "title": "2027년 제조 창업 활성화 지원사업 주관기관 모집 공고"
+    },
+    "180022": {
+      "age": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
+      "checked_at": "2026-12-22T17:32:16+00:00",
+      "id": "180022",
+      "is_target": true,
+      "link": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022",
+      "notified_at": "2026-12-22T17:35:14+00:00",
+      "notified_signature": "18e109d0b14050c0d7ffb2c82498d792ef88ea773e88c59917484df787433ad9",
+      "period": "2026-12-22 ~ 2026-12-24 17:00",
+      "signature": "18e109d0b14050c0d7ffb2c82498d792ef88ea773e88c59917484df787433ad9",
+      "title": "호서대학교 서울창업보육센터 신규입주모집 공고"
     }
   },
-  "updated_at": "2026-12-22T02:39:34+00:00",
+  "updated_at": "2026-12-22T17:35:14+00:00",
   "version": 2
 }
